@@ -1,0 +1,6 @@
+{
+  "name": "Zion Study Centre",
+  "description": "Official single-page website for Zion Study Centre, a multi-disciplinary educational and training institution in Kubwa, Abuja, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

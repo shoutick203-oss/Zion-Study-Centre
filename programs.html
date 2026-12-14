@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programs | Zion Study Centre — Kubwa, Abuja</title>
+  <meta name="description" content="Explore AI, Video Editing, Graphics Design, Computing, Coding, JAMB, NECO, NABTEB, and international exam programs at Zion Study Centre." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER (STICKY) -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Zion Study Centre Home">
+        <!-- REPLACE WITH REAL PHOTO / LOGO -->
+        <div class="brand-logo" aria-hidden="true" title="REPLACE WITH REAL PHOTO">
+          <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+        <span class="brand-name">Zion Study Centre</span>
+      </a>
+
+      <div class="header-right">
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="programs.html" class="nav-link is-active" aria-current="page">Programs</a></li>
+            <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+            <li><a href="blog.html" class="nav-link">Blog</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass search-icon" aria-hidden="true"></i>
+          <input
+            type="search"
+            id="siteSearchInput"
+            class="search-input"
+            placeholder="Filter programs by keyword..."
+            aria-label="Filter programs by keyword"
+            autocomplete="off"
+          />
+          <button type="button" id="siteSearchClear" class="search-clear" aria-label="Clear search">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+          <div id="searchResultsDropdown" class="search-results-dropdown" role="listbox" aria-label="Search results"></div>
+        </div>
+
+        <button
+          type="button"
+          id="menuToggle"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+          aria-label="Toggle navigation menu"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer">
+      <div class="mobile-search-wrap">
+        <i class="fa-solid fa-magnifying-glass search-icon" aria-hidden="true"></i>
+        <input
+          type="search"
+          id="mobileSearchInput"
+          class="search-input"
+          placeholder="Filter programs (e.g. AI, JAMB)..."
+          aria-label="Filter programs on mobile"
+        />
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+        <li><a href="about.html" class="mobile-nav-link">About</a></li>
+        <li><a href="programs.html" class="mobile-nav-link is-active">Programs</a></li>
+        <li><a href="gallery.html" class="mobile-nav-link">Gallery</a></li>
+        <li><a href="blog.html" class="mobile-nav-link">Blog</a></li>
+        <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+      <div class="container">
+        <nav class="page-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Programs</span>
+        </nav>
+        <h1>Our Programs</h1>
+        <p>Practical digital skills training and focused national and international examination preparation in Kubwa, Abuja.</p>
+      </div>
+    </section>
+
+    <!-- PROGRAMS GRID -->
+    <section class="section section--tint">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Academic &amp; Tech Tracks</span>
+          <h2 class="section-title">Available Courses</h2>
+          <p class="section-subtitle">
+            Use the header search bar to filter courses by keyword, or browse every programme offered at Zion Study Centre.
+          </p>
+        </div>
+
+        <div id="searchStatusBar" class="search-status-bar" aria-live="polite">
+          <span id="searchStatusText">Showing programs matching your search.</span>
+          <button type="button" id="resetSearchBtn" class="btn btn--orange" style="padding: 8px 16px; font-size: 0.85rem;">
+            Show All Programs
+          </button>
+        </div>
+
+        <div class="programs-grid" id="programsGrid">
+          <article class="program-card" data-keywords="artificial intelligence ai machine learning automation prompt engineering">
+            <div class="program-icon" aria-hidden="true"><i class="fa-solid fa-brain"></i></div>
+            <h3 class="program-title">Artificial Intelligence (AI)</h3>
+            <p class="program-desc">Master practical AI workflows, automation tools, and modern data concepts.</p>
+          </article>
+
+          <article class="program-card" data-keywords="video editing filmmaking production storytelling premiere cut">
+            <div class="program-icon" aria-hidden="true"><i class="fa-solid fa-film"></i></div>
+            <h3 class="program-title">Video Editing</h3>
+            <p class="program-desc">Learn professional cutting, color grading, motion titles, and audio mixing.</p>
+          </article>
+
+          <article class="program-card" data-keywords="graphics design branding photoshop illustrator visual communication">
+            <div class="program-icon" aria-hidden="true"><i class="fa-solid fa-pen-nib"></i></div>
+            <h3 class="program-title">Graphics Design</h3>
+            <p class="program-desc">Create compelling brand identities, print layouts, and digital visuals.</p>
+          </article>
+
+          <article class="program-card" data-keywords="basic fundamentals in computing computer office microsoft digital literacy">
+            <div class="program-icon" aria-hidden="true"><i class="fa-solid fa-desktop"></i></div>
+            <h3 class="program-title">Basic Fundamentals in Computing</h3>
+            <p class="program-desc">Build essential computer literacy, office productivity, and internet fluency.</p>
+          </article>
+
+          <article class="program-card" data-keywords="basic fundamentals in coding programming html css javascript python web">
+            <div class="program-icon" aria-hidden="true"><i class="fa-solid fa-code"></i></div>
+            <h3 class="program-title">Basic Fundamentals in Coding</h3>
+            <p class="program-desc">Start writing clean code through foundational web and logic projects.</p>
+          </article>
+
+          <article class="program-card" data-keywords="jamb utme university entrance mock cbt examination preparation">
+            <div class="program-icon" aria-hidden="true"><i class="fa-solid fa-book-open-reader"></i></div>
+            <h3 class="program-title">JAMB</h3>
+            <p class="program-desc">Intensive UTME coaching with CBT practice drills and subject mastery.</p>
+          </article>
+
+          <article class="program-card" data-keywords="neco secondary school senior certificate exam preparation">
+            <div class="program-icon" aria-hidden="true"><i class="fa-solid fa-file-pen"></i></div>
+            <h3 class="program-title">NECO</h3>
+            <p class="program-desc">Targeted syllabus coverage and past-question clinics for top grades.</p>
+          </article>
+
+          <article class="program-card" data-keywords="nabteb technical vocational examination preparation">
+            <div class="program-icon" aria-hidden="true"><i class="fa-solid fa-compass-drafting"></i></div>
+            <h3 class="program-title">NABTEB</h3>
+            <p class="program-desc">Focused academic and technical exam preparation with guided tutorials.</p>
+          </article>
+
+          <article class="program-card" data-keywords="many more courses ielts toefl sat gre leadership">
+            <div class="program-icon" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></div>
+            <h3 class="program-title">And Many More Courses</h3>
+            <p class="program-desc">Discover IELTS, TOEFL, SAT, GRE, and custom professional workshops.</p>
+          </article>
+        </div>
+
+        <div id="programEmpty" class="program-empty">
+          <p style="font-weight: 600; color: var(--blue-primary); margin-bottom: 12px;">
+            No programs matched your keyword.
+          </p>
+          <button type="button" id="emptyResetBtn" class="btn btn--orange">Reset Filter</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECIALIZED ACADEMIES -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="cta-strip">
+          <div>
+            <h2>Need Help Choosing a Programme?</h2>
+            <p>Speak directly with an admissions advisor on WhatsApp or visit our Kubwa office for personalized guidance.</p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+            <a href="https://wa.me/2348179383426" target="_blank" rel="noopener noreferrer" class="btn btn--orange">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+              Chat on WhatsApp
+            </a>
+            <a href="contact.html" class="btn btn--white">
+              <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+              Enroll Now
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Zion Study Centre</h3>
+          <p class="footer-desc">
+            A leading multi-disciplinary educational and training institution committed to academic excellence and professional development.
+          </p>
+          <div class="footer-socials" aria-label="Social Media Links">
+            <a href="https://facebook.com/zionstudycentre" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+            </a>
+            <a href="https://youtube.com/@zionstudycentre" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="YouTube">
+              <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+            </a>
+            <a href="https://tiktok.com/@zionstudycentre" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="TikTok">
+              <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+            </a>
+            <a href="https://instagram.com/zionstudycentre" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Instagram">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://linkedin.com/company/zionstudycentre" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+          </div>
+          <a href="https://wa.me/2348179383426" target="_blank" rel="noopener noreferrer" class="footer-whatsapp-btn">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+            Need Help Choosing a Programme? Chat with Us on WhatsApp
+          </a>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="programs.html">Our Programs</a></li>
+            <li><a href="contact.html">Admissions</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Programs</h3>
+          <ul class="footer-links">
+            <li><a href="programs.html">Technology &amp; Computer Academy</a></li>
+            <li><a href="programs.html">International Exams (IELTS, TOEFL, SAT, GRE)</a></li>
+            <li><a href="programs.html">Secondary School Preparation</a></li>
+            <li><a href="blog.html">Resources &amp; Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact Us</h3>
+          <ul class="footer-contact-list">
+            <li>
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <span>ZION TOWERS OPPOSITE MTN OFFICE, ALONG GENERAL HOSPITAL, KUBWA, Abuja</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <a href="tel:+2348179383426">+2348179383426</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              <a href="mailto:info@zionstudycentre.com.ng">info@zionstudycentre.com.ng</a>
+            </li>
+          </ul>
+
+          <div class="office-hours-card">
+            <strong><i class="fa-solid fa-clock" aria-hidden="true"></i> Office Hours</strong>
+            <span>Mon - Sat: 8:00 AM - 6:00 PM</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom-inner">
+          <p class="copyright">All Rights Reserved. &copy; 2026 Zion Study Centre &amp; Leadership Academy</p>
+          <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Back to top">
+            <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+          </button>
+          <div class="legal-links">
+            <button type="button" data-legal="privacy">Privacy Policy</button>
+            <button type="button" data-legal="terms">Terms &amp; Conditions</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="floatingActions" class="floating-actions" aria-label="Quick Contact Actions">
+    <a href="https://wa.me/2348179383426" target="_blank" rel="noopener noreferrer" class="float-btn float-btn--whatsapp" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+      <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+    </a>
+    <a href="tel:+2348179383426" class="float-btn float-btn--phone" aria-label="Call Zion Study Centre" title="Call +2348179383426">
+      <i class="fa-solid fa-phone" aria-hidden="true"></i>
+    </a>
+  </div>
+
+  <div id="legalModal" class="info-modal" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle">
+    <div class="info-modal-card">
+      <div class="info-modal-header">
+        <h3 id="legalModalTitle">Policy</h3>
+        <button type="button" id="legalModalClose" class="info-modal-close" aria-label="Close modal">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+      <p id="legalModalBody" style="color: var(--muted-text); font-size: 0.95rem;"></p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

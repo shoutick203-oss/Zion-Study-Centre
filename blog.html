@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog &amp; Social Media | Zion Study Centre — Kubwa, Abuja</title>
+  <meta name="description" content="Follow Zion Study Centre across Facebook, YouTube, TikTok, Instagram, and LinkedIn for admissions news and study resources." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER (STICKY) -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Zion Study Centre Home">
+        <!-- REPLACE WITH REAL PHOTO / LOGO -->
+        <div class="brand-logo" aria-hidden="true" title="REPLACE WITH REAL PHOTO">
+          <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+        <span class="brand-name">Zion Study Centre</span>
+      </a>
+
+      <div class="header-right">
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="programs.html" class="nav-link">Programs</a></li>
+            <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+            <li><a href="blog.html" class="nav-link is-active" aria-current="page">Blog</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass search-icon" aria-hidden="true"></i>
+          <input
+            type="search"
+            id="siteSearchInput"
+            class="search-input"
+            placeholder="Search programs or pages..."
+            aria-label="Search programs or pages"
+            autocomplete="off"
+          />
+          <button type="button" id="siteSearchClear" class="search-clear" aria-label="Clear search">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+          <div id="searchResultsDropdown" class="search-results-dropdown" role="listbox" aria-label="Search results"></div>
+        </div>
+
+        <button
+          type="button"
+          id="menuToggle"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+          aria-label="Toggle navigation menu"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer">
+      <div class="mobile-search-wrap">
+        <i class="fa-solid fa-magnifying-glass search-icon" aria-hidden="true"></i>
+        <input
+          type="search"
+          id="mobileSearchInput"
+          class="search-input"
+          placeholder="Search programs (e.g. AI, JAMB)..."
+          aria-label="Search programs on mobile"
+        />
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+        <li><a href="about.html" class="mobile-nav-link">About</a></li>
+        <li><a href="programs.html" class="mobile-nav-link">Programs</a></li>
+        <li><a href="gallery.html" class="mobile-nav-link">Gallery</a></li>
+        <li><a href="blog.html" class="mobile-nav-link is-active">Blog</a></li>
+        <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+      <div class="container">
+        <nav class="page-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Blog</span>
+        </nav>
+        <h1>Blog &amp; Social Media Channels</h1>
+        <p>Stay connected with Zion Study Centre for admissions news, study tips, student spotlights, and live video tutorials.</p>
+      </div>
+    </section>
+
+    <!-- SOCIAL MEDIA CHANNELS -->
+    <section class="section section--tint">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Community &amp; Updates</span>
+          <h2 class="section-title">Follow Us Across Our Channels</h2>
+          <p class="section-subtitle">
+            Join learners, parents, and alumni across our official social platforms for daily updates.
+          </p>
+        </div>
+
+        <div class="social-grid">
+          <article class="social-card">
+            <div class="social-card-icon" aria-hidden="true"><i class="fa-brands fa-facebook-f"></i></div>
+            <h3>Facebook</h3>
+            <p>Campus announcements, admission dates, and community highlights.</p>
+            <a href="https://facebook.com/zionstudycentre" target="_blank" rel="noopener noreferrer" class="btn btn--orange">Follow us</a>
+          </article>
+
+          <article class="social-card">
+            <div class="social-card-icon" aria-hidden="true"><i class="fa-brands fa-youtube"></i></div>
+            <h3>YouTube</h3>
+            <p>Video lessons, JAMB/NECO walk-throughs, and tech tutorials.</p>
+            <a href="https://youtube.com/@zionstudycentre" target="_blank" rel="noopener noreferrer" class="btn btn--orange">Follow us</a>
+          </article>
+
+          <article class="social-card">
+            <div class="social-card-icon" aria-hidden="true"><i class="fa-brands fa-tiktok"></i></div>
+            <h3>TikTok</h3>
+            <p>Quick study tips, coding clips, and student life moments.</p>
+            <a href="https://tiktok.com/@zionstudycentre" target="_blank" rel="noopener noreferrer" class="btn btn--orange">Follow us</a>
+          </article>
+
+          <article class="social-card">
+            <div class="social-card-icon" aria-hidden="true"><i class="fa-brands fa-instagram"></i></div>
+            <h3>Instagram</h3>
+            <p>Creative design showcases, cohort spotlights, and event reels.</p>
+            <a href="https://instagram.com/zionstudycentre" target="_blank" rel="noopener noreferrer" class="btn btn--orange">Follow us</a>
+          </article>
+
+          <article class="social-card">
+            <div class="social-card-icon" aria-hidden="true"><i class="fa-brands fa-linkedin-in"></i></div>
+            <h3>LinkedIn</h3>
+            <p>Career insights, alumni stories, and institutional partnerships.</p>
+            <a href="https://linkedin.com/company/zionstudycentre" target="_blank" rel="noopener noreferrer" class="btn btn--orange">Follow us</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAMPUS BULLETINS -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Campus Highlights</span>
+          <h2 class="section-title">Latest Notes &amp; Study Guides</h2>
+        </div>
+
+        <div class="articles-grid">
+          <article class="article-card">
+            <span class="article-meta">Exam Preparation · JAMB &amp; NECO</span>
+            <h3>How Timed CBT Drills Improve UTME Speed and Accuracy</h3>
+            <p>Consistent weekly mock sessions help candidates manage time across four subjects and build exam-day confidence.</p>
+            <a href="programs.html?q=JAMB" class="explore-card-link">Explore Exam Prep <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </article>
+
+          <article class="article-card">
+            <span class="article-meta">Tech Academy · AI &amp; Coding</span>
+            <h3>Starting Your Digital Career with Practical Project Portfolios</h3>
+            <p>From coding fundamentals to AI productivity workflows, learners finish every cohort with real portfolio deliverables.</p>
+            <a href="programs.html?q=AI" class="explore-card-link">Explore Tech Courses <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </article>
+
+          <article class="article-card">
+            <span class="article-meta">Admissions · Kubwa Campus</span>
+            <h3>Open Enrollment for Weekday &amp; Weekend Cohorts</h3>
+            <p>Flexible morning, afternoon, and Saturday schedules are available at Zion Towers opposite MTN Office, Kubwa.</p>
+            <a href="contact.html" class="explore-card-link">Visit Admissions <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Zion Study Centre</h3>
+          <p class="footer-desc">
+            A leading multi-disciplinary educational and training institution committed to academic excellence and professional development.
+          </p>
+          <div class="footer-socials" aria-label="Social Media Links">
+            <a href="https://facebook.com/zionstudycentre" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+            </a>
+            <a href="https://youtube.com/@zionstudycentre" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="YouTube">
+              <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+            </a>
+            <a href="https://tiktok.com/@zionstudycentre" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="TikTok">
+              <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+            </a>
+            <a href="https://instagram.com/zionstudycentre" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Instagram">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://linkedin.com/company/zionstudycentre" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+          </div>
+          <a href="https://wa.me/2348179383426" target="_blank" rel="noopener noreferrer" class="footer-whatsapp-btn">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+            Need Help Choosing a Programme? Chat with Us on WhatsApp
+          </a>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="programs.html">Our Programs</a></li>
+            <li><a href="contact.html">Admissions</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Programs</h3>
+          <ul class="footer-links">
+            <li><a href="programs.html">Technology &amp; Computer Academy</a></li>
+            <li><a href="programs.html">International Exams (IELTS, TOEFL, SAT, GRE)</a></li>
+            <li><a href="programs.html">Secondary School Preparation</a></li>
+            <li><a href="blog.html">Resources &amp; Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact Us</h3>
+          <ul class="footer-contact-list">
+            <li>
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <span>ZION TOWERS OPPOSITE MTN OFFICE, ALONG GENERAL HOSPITAL, KUBWA, Abuja</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <a href="tel:+2348179383426">+2348179383426</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              <a href="mailto:info@zionstudycentre.com.ng">info@zionstudycentre.com.ng</a>
+            </li>
+          </ul>
+
+          <div class="office-hours-card">
+            <strong><i class="fa-solid fa-clock" aria-hidden="true"></i> Office Hours</strong>
+            <span>Mon - Sat: 8:00 AM - 6:00 PM</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom-inner">
+          <p class="copyright">All Rights Reserved. &copy; 2026 Zion Study Centre &amp; Leadership Academy</p>
+          <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Back to top">
+            <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+          </button>
+          <div class="legal-links">
+            <button type="button" data-legal="privacy">Privacy Policy</button>
+            <button type="button" data-legal="terms">Terms &amp; Conditions</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="floatingActions" class="floating-actions" aria-label="Quick Contact Actions">
+    <a href="https://wa.me/2348179383426" target="_blank" rel="noopener noreferrer" class="float-btn float-btn--whatsapp" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+      <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+    </a>
+    <a href="tel:+2348179383426" class="float-btn float-btn--phone" aria-label="Call Zion Study Centre" title="Call +2348179383426">
+      <i class="fa-solid fa-phone" aria-hidden="true"></i>
+    </a>
+  </div>
+
+  <div id="legalModal" class="info-modal" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle">
+    <div class="info-modal-card">
+      <div class="info-modal-header">
+        <h3 id="legalModalTitle">Policy</h3>
+        <button type="button" id="legalModalClose" class="info-modal-close" aria-label="Close modal">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+      <p id="legalModalBody" style="color: var(--muted-text); font-size: 0.95rem;"></p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
